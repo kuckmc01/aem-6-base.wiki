@@ -47,14 +47,14 @@ Created new component named embercomponent (copied testcomponent and renamed)
 Created folder structure and files
 ---------------------------
 * embercomponent
- * clientlib
-  * js
-   * app.js 
-  * js.txt 
-  * .content.xml 
- * .content.xml
- * dialog.xml
- * embercomponent.html
+* ++ clientlib
+* ++++ js
+* ++++++ app.js 
+* ++++ js.txt 
+* ++++ .content.xml 
+* ++ .content.xml
+* ++ dialog.xml
+* ++ embercomponent.html
 ---------------------------
 
 
