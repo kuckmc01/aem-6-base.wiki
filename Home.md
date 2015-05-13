@@ -54,7 +54,10 @@ This is the paths created by the dam for each file:
 * /content/dam/content/MFalcon.jpg 
 * /content/dam/content/Enterprise.jpg
 Vlt down these files and add the folder containing these images to ui.content/src/main/content/jcr_root/content/dam/content 
-These assets will now be available when we build the project
----------------------------
+These assets will now be available when we build the project.
+
+---
+
+
 
 
