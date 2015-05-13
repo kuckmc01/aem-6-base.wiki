@@ -48,6 +48,12 @@ Created folder structure and files
 ---------------------------
 
 ---------------------------
+## Getting Started
+Follow the tutorial from RequireJS and AEM 6. KISS.
+## Getting Emberjs
+Download Emberjs
+## Setup Emberjs
+## Add Some Content
 Upload two images into the dam
 I used an image of the Enterprise and the Millennium Falcon.
 This is the paths created by the dam for each file:
