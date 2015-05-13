@@ -46,18 +46,15 @@ May 11, 2015
 Created new component named embercomponent (copied testcomponent and renamed)
 Created folder structure and files
 ---------------------------
-* embercomponent
-* ++ clientlib
-* ++++ js
-* ++++++ app.js 
-* ++++ js.txt 
-* ++++ .content.xml 
-* ++ .content.xml
-* ++ dialog.xml
-* ++ embercomponent.html
+
 ---------------------------
-
-
-
+Upload two images into the dam
+I used an image of the Enterprise and the Millennium Falcon.
+This is the paths created by the dam for each file:
+* /content/dam/content/MFalcon.jpg 
+* /content/dam/content/Enterprise.jpg
+Vlt down these files and add the folder containing these images to ui.content/src/main/content/jcr_root/content/dam/content 
+These assets will now be available when we build the project
+---------------------------
 
 
