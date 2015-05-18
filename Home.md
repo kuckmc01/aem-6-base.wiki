@@ -1,7 +1,7 @@
 # Emberjs.adaptTo(AEM)
-## Emberjs and AEM
-![](http://i.imgur.com/8FMnFV4.png)
 
+![](http://i.imgur.com/8FMnFV4.png)
+## Emberjs and AEM
 Emberjs is a popular framework for ambitious web applications.  It can be used to create Single Page Applications or SPA.  Emberjs can be used with AEM.
 
 Here is a simple approach to getting Emberjs working inside AEM.
