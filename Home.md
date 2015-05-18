@@ -8,7 +8,7 @@ Here is a simple approach to getting Emberjs working inside AEM.
 
 # Getting Started
 Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
-If you don't want to go through the complete Requirejs tutorial is is okay to just do the maven archetype portion, but will make this tutorial slightly more difficult to follow.
+If you don't want to go through the complete Requirejs tutorial is is okay to just do the maven archetype portion, but will make this tutorial slightly more difficult to follow.  If you do not want to follow the tutorial, checkout out [github](https://github.com/kuckmc01/aem-6-base).  Note: the github version is a working project and may not work by the time you view it.
 ## Getting Emberjs
 Download [Emberjs and Template Compiler](http://emberjs.com/builds/#/release) (I used debug version 1.11.3)
 ## Setup Emberjs
@@ -252,3 +252,4 @@ In ```App.SpaceshipController```, the done editing section is how we save items 
 
 # Conclusion
 It is possible to adapt Emberjs to AEM for Single Page Applications or other applications.  It could be used to edit the pages similar to what already exists within AEM, but without using dialogs or inline editing.  The really awesome part is the fact that these updates are displayed on the page automatically without a page refresh and are saved automatically.
+
