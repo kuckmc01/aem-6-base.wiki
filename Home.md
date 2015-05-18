@@ -225,7 +225,7 @@ Add this below the line that contains cssId.vendor (from requirejs tutorial) in 
 
 Under /ui.content/src/main/content/jcr_root/content/content/en/.content.xml
 
-Add the following after ```</testcomponent>``` :+1: 
+Add the following after `</testcomponent>`  
 
 ```HTML
 <embercomponent
