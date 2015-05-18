@@ -1,11 +1,11 @@
 # Emberjs and AEM
 
 *****
-### Getting Started
+# Getting Started
 Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
-### Getting Emberjs
+## Getting Emberjs
 Download [Emberjs and Template Compiler](http://emberjs.com/builds/#/release) (I used debug version 1.11.3)
-### Setup Emberjs
+## Setup Emberjs
 
 Under etc/designs/apps create folder structure and files here
 
@@ -31,7 +31,7 @@ vendor/ember-template-compiler.js
 vendor/require-ember.js
 ```
 
-### Add Some Content
+## Add Some Content
 Upload two images into the dam
 I used an image of the Enterprise and the Millennium Falcon.
 This is the paths created by the dam for each file:
@@ -41,8 +41,8 @@ This is the paths created by the dam for each file:
 vlt down these files and add the folder containing these images to ui.content/src/main/content/jcr_root/content/dam/content 
 
 These assets will now be available when we build the project.
-### Setup AEM
-## Component
+## Setup AEM
+### Component
 Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
 Created folder structure and files
 
@@ -63,11 +63,9 @@ ember-test.js
 
 app.js
 
-
-
 ```
 
-# App.js
+### App.js
 This contains the Ember app.
 
 Add the following code:
@@ -133,7 +131,7 @@ App.SpaceshipController = Ember.Controller.extend({
 
 ```
 
-# embercomponent.html
+### embercomponent.html
 This contains the templates.  For now, will just be using client side templating.  This method is the slowest but the easiest to get started.
 
 ```HTML
