@@ -7,7 +7,7 @@ Here is a simple approach to getting Emberjs working inside AEM.
 
 # Getting Started
 Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
-If you don't want to go through the complete Requirejs tutorial is is okay to just do the maven archetype portion.
+If you don't want to go through the complete Requirejs tutorial is is okay to just do the maven archetype portion, but will make this tutorial slightly more difficult to follow.
 ## Getting Emberjs
 Download [Emberjs and Template Compiler](http://emberjs.com/builds/#/release) (I used debug version 1.11.3)
 ## Setup Emberjs
