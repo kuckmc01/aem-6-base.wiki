@@ -51,14 +51,13 @@ image of embercomponent
 ## Getting Started
 Follow the tutorial from RequireJS and AEM 6. KISS.
 ## Getting Emberjs
-Download Emberjs (I used debug version 1.11.3)
+Download Emberjs and Template Compiler(I used debug version 1.11.3)
 ## Setup Emberjs
 Under etc/designs/apps create folder structure and files here
 ----------------------
 image of clientlib-ember
 ----------------------
 I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
-## Setup AEM
 ## Add Some Content
 Upload two images into the dam
 I used an image of the Enterprise and the Millennium Falcon.
@@ -67,7 +66,11 @@ This is the paths created by the dam for each file:
 * /content/dam/content/Enterprise.jpg
 Vlt down these files and add the folder containing these images to ui.content/src/main/content/jcr_root/content/dam/content 
 These assets will now be available when we build the project.
-
+## Setup AEM
+Add this below the line that contains cssId.vendor (from requirejs tutorial) in headlibs.html
+```HTML
+<sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
+```
 ---
 
 
