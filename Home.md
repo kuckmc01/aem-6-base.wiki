@@ -247,7 +247,7 @@ In the embercomponent.html, we had our templates.  Notice, that the id in the fi
 
 In the app.js, we have the typical ember app (combined into one file), but we added some AEM specifics into this.
 
-In ```App.SpaceshipsRoute```, we added are json to be fetched when the page loads. 
+In ```App.SpaceshipsRoute```, we added json to be fetched when the page loads. 
 In ```App.SpaceshipController```, the done editing section is how we save items directly into the backend.  Here we also added a way for editing to only be available if AEM is in edit mode.  
 
 # Conclusion
