@@ -52,7 +52,7 @@ Download Emberjs and Template Compiler(I used debug version 1.11.3)
 Under etc/designs/apps create folder structure and files here
 
 ----------------------
-image of clientlib-ember
+![](http://i.imgur.com/Nc27qwr.png)
 ----------------------
 
 I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
@@ -73,8 +73,7 @@ Created folder structure and files
 
 ---------------------------
 
-image of embercomponent
-
+![](http://i.imgur.com/Axp7q3E.png)
 ---------------------------
 
 # App.js
