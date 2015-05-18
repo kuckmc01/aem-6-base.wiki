@@ -22,11 +22,13 @@ Under etc/designs/apps create folder structure and files here
 I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
 
 Inside .content.xml add/change 
+
 ```XML
     categories="[cssId.ember]"
     dependencies="[jquery]"
 ```
 Inside js.txt add/change
+
 ```
 #base=js
 
@@ -216,13 +218,15 @@ This contains the templates.  For now, will just be using client side templating
 
 ## Wire it up
 Add this below the line that contains cssId.vendor (from requirejs tutorial) in headlibs.html
+
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
 ```
 
 Under /ui.content/src/main/content/jcr_root/content/content/en/.content.xml
 
-Add the following after ```</testcomponent>```
+Add the following after ```</testcomponent>``` :+1: 
+
 ```HTML
 <embercomponent
     jcr:primaryType="nt:unstructured"
@@ -235,6 +239,7 @@ Add the following after ```</testcomponent>```
         </jcr:content>
 </embercomponent>
 ```
+
 The json section might look a little bit odd, but AEM xml requires json to be HTML delimited.  The way I got this was to add everything from above (except the json property), build the project.  I then went to [CRXDE lite](http://localhost:4502/crx/de/index.jsp), added the json property with the json content (under /content/content/en/jcr:content/par/embercomponent/jcr:content) and saved it.  I then vlt (vaulted) down the result and put it into the xml file.  
 
 Build and open [http://localhost:4502/content/content/en.html](http://localhost:4502/content/content/en.html)
