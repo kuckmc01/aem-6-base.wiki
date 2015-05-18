@@ -1,5 +1,5 @@
+# Emberjs and AEM
 
-#### Emberjs and AEM
 *****
 ### Getting Started
 Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
@@ -220,6 +220,5 @@ Add this below the line that contains cssId.vendor (from requirejs tutorial) in 
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
 ```
-
 
 
