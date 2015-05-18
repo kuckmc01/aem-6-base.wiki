@@ -50,6 +50,7 @@ Download Emberjs and Template Compiler(I used debug version 1.11.3)
 ## Setup Emberjs
 
 Under etc/designs/apps create folder structure and files here
+
 ----------------------
 image of clientlib-ember
 ----------------------
