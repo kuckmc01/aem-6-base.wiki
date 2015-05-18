@@ -43,16 +43,22 @@ May 11, 2015
 ############
 ###Emberjs and AEM
 *****
-Created new component named embercomponent (copied testcomponent and renamed)
+Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
 Created folder structure and files
 ---------------------------
-
+image of embercomponent
 ---------------------------
 ## Getting Started
 Follow the tutorial from RequireJS and AEM 6. KISS.
 ## Getting Emberjs
-Download Emberjs
+Download Emberjs (I used debug version 1.11.3)
 ## Setup Emberjs
+Under etc/designs/apps create folder structure and files here
+----------------------
+image of clientlib-ember
+----------------------
+I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
+## Setup AEM
 ## Add Some Content
 Upload two images into the dam
 I used an image of the Enterprise and the Millennium Falcon.
