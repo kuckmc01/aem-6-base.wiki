@@ -1,17 +1,22 @@
-# Emberjs and AEM
+# Emberjs.adaptTo(AEM)
+## Emberjs and AEM
 
-*****
+Emberjs is a popular framework for ambitious web applications.  It can be used to create Single Page Applications or SPA.  Emberjs can be used with AEM.
+
+Here is a simple approach to getting Emberjs working inside AEM.
+
 # Getting Started
 Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
+If you don't want to go through the complete Requirejs tutorial is is okay to just do the maven archetype portion.
 ## Getting Emberjs
 Download [Emberjs and Template Compiler](http://emberjs.com/builds/#/release) (I used debug version 1.11.3)
 ## Setup Emberjs
 
 Under etc/designs/apps create folder structure and files here
 
-----------------------
+
 ![](http://i.imgur.com/Nc27qwr.png)
-----------------------
+
 
 I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
 
@@ -45,10 +50,7 @@ These assets will now be available when we build the project.
 Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
 Created folder structure and files
 
----------------------------
-
 ![](http://i.imgur.com/Axp7q3E.png)
----------------------------
 
 Inside .content.xml add/change
 ```
@@ -234,3 +236,6 @@ Add the following after ```</testcomponent>```
 ```
 
 Build and open [http://localhost:4502/content/content/en.html](http://localhost:4502/content/content/en.html)
+
+## Putting it all together
+
