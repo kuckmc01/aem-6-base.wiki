@@ -234,8 +234,20 @@ Add the following after ```</testcomponent>```
         </jcr:content>
 </embercomponent>
 ```
+The json section might look a little bit odd, but AEM xml requires json to be HTML delimited.  The way I got this was to add everything from above (except the json property), build the project.  I then went to [CRXDE lite](http://localhost:4502/crx/de/index.jsp), added the json property with the json content (under /content/content/en/jcr:content/par/embercomponent/jcr:content) and saved it.  I then vlt (vaulted) down the result and put it into the xml file.  
 
 Build and open [http://localhost:4502/content/content/en.html](http://localhost:4502/content/content/en.html)
 
 ## Putting it all together
 
+We followed the Requirejs and AEM. KISS. Tutorial, created a component to contain the Ember app, created the clientlibs for Ember, created uploaded some images into the DAM to be used in the Ember app, and added a starting point for the content to be added to the en page.
+
+In the embercomponent.html, we had our templates.  Notice, that the id in the first div is 'ember-container' and it how we attached the app.js file to the HTML.
+
+In the app.js, we have the typical ember app (combined into one file), but we added some AEM specifics into this.
+
+In ```App.SpaceshipsRoute```, we added are json to be fetched when the page loads. 
+In ```App.SpaceshipController```, the done editing section is how we save items directly into the backend.  Here we also added a way for editing to only be available if AEM is in edit mode.  
+
+# Conclusion
+It is possible to adapt Emberjs to AEM for Single Page Applications or other applications.  It could be used to edit the pages similar to what already exists within AEM, but without using dialogs or inline editing.  The really awesome part is the fact that these updates are displayed on the page automatically without a page refresh and are saved automatically.
