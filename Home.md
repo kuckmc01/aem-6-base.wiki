@@ -44,9 +44,9 @@ May 11, 2015
 #### Emberjs and AEM
 *****
 ### Getting Started
-Follow the tutorial from RequireJS and AEM 6. KISS.
+Follow the tutorial from [RequireJS and AEM 6. KISS](http://labs.sixdimensions.com/blog/2015-05-08/requirejs-kiss/). 
 ### Getting Emberjs
-Download Emberjs and Template Compiler(I used debug version 1.11.3)
+Download [Emberjs and Template Compiler](http://emberjs.com/builds/#/release) (I used debug version 1.11.3)
 ### Setup Emberjs
 
 Under etc/designs/apps create folder structure and files here
@@ -92,6 +92,22 @@ Created folder structure and files
 
 ![](http://i.imgur.com/Axp7q3E.png)
 ---------------------------
+
+Inside .content.xml add/change
+```
+categories="[cssId.test]
+```
+
+Inside js.txt add/change
+```
+#base=js
+ember-test.js
+
+app.js
+
+
+
+```
 
 # App.js
 This contains the Ember app.
@@ -246,7 +262,6 @@ Add this below the line that contains cssId.vendor (from requirejs tutorial) in 
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
 ```
-
 
 
 
