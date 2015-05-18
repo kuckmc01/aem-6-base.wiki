@@ -56,6 +56,23 @@ Under etc/designs/apps create folder structure and files here
 ----------------------
 
 I could have put the ember files in the same clientlib-vendor that contained the require js files but I made them independent, so they could be loaded at different times.
+
+Inside .content.xml add/change 
+```XML
+    categories="[cssId.ember]"
+    dependencies="[jquery]"
+```
+Inside js.txt add/change
+```
+#base=js
+
+vendor/ember.debug.js
+#used for client side compilation
+vendor/ember-template-compiler.js
+#create ember as a require module
+vendor/require-ember.js
+```
+
 ### Add Some Content
 Upload two images into the dam
 I used an image of the Enterprise and the Millennium Falcon.
@@ -229,7 +246,6 @@ Add this below the line that contains cssId.vendor (from requirejs tutorial) in 
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
 ```
-
 
 
 
