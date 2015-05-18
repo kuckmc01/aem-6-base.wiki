@@ -41,7 +41,7 @@ see http://stackoverflow.com/questions/13605600/requirejs-difference-between-req
 ############
 May 11, 2015
 ############
-'''Emberjs and AEM
+###Emberjs and AEM
 *****
 Created new component named embercomponent (copied testcomponent and renamed)
 Created folder structure and files
