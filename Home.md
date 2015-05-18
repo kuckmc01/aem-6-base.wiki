@@ -67,15 +67,19 @@ These assets will now be available when we build the project.
 # Component
 Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
 Created folder structure and files
+
 ---------------------------
+
 image of embercomponent
+
 ---------------------------
+
 # Wire it up
 Add this below the line that contains cssId.vendor (from requirejs tutorial) in headlibs.html
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
 ```
----
+
 
 
 
