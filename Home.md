@@ -27,8 +27,7 @@ Inside js.txt add/change
 vendor/ember.debug.js
 #used for client side compilation
 vendor/ember-template-compiler.js
-#create ember as a require module
-vendor/require-ember.js
+
 ```
 
 ## Add Some Content
@@ -127,7 +126,6 @@ App.SpaceshipController = Ember.Controller.extend({
         }
     }
 });
-
 
 ```
 
