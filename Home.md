@@ -41,18 +41,14 @@ see http://stackoverflow.com/questions/13605600/requirejs-difference-between-req
 ############
 May 11, 2015
 ############
-###Emberjs and AEM
+### Emberjs and AEM
 *****
-Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
-Created folder structure and files
----------------------------
-image of embercomponent
----------------------------
 ## Getting Started
 Follow the tutorial from RequireJS and AEM 6. KISS.
 ## Getting Emberjs
 Download Emberjs and Template Compiler(I used debug version 1.11.3)
 ## Setup Emberjs
+
 Under etc/designs/apps create folder structure and files here
 ----------------------
 image of clientlib-ember
@@ -67,6 +63,13 @@ This is the paths created by the dam for each file:
 Vlt down these files and add the folder containing these images to ui.content/src/main/content/jcr_root/content/dam/content 
 These assets will now be available when we build the project.
 ## Setup AEM
+# Component
+Created new component named embercomponent (I copied testcomponent [from require js tutorial] and renamed)
+Created folder structure and files
+---------------------------
+image of embercomponent
+---------------------------
+# Wire it up
 Add this below the line that contains cssId.vendor (from requirejs tutorial) in headlibs.html
 ```HTML
 <sly data-sly-use.clientLib="/libs/granite/sightly/templates/clientlib.html" data-sly-call="${clientLib.js @ categories='cssId.ember'}" data-sly-unwrap/>
