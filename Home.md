@@ -275,5 +275,3 @@ In ```App.SpaceshipController```, the done editing section is how we save items 
 
 ## Conclusion
 It is possible to adapt Emberjs to AEM for Single Page Applications or other applications.  It could be used to edit the pages similar to what already exists within AEM, but without using dialogs or inline editing.  The really awesome part is the fact that these updates are displayed on the page automatically without a page refresh and are saved automatically.
-
-test.
